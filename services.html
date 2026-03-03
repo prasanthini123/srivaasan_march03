@@ -1,0 +1,3167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Vaasan Browsing & E-Sevai Maiyam | Complete Services List</title>
+    <meta name="description" content="Sri Vaasan Browsing & E-Sevai Maiyam provides comprehensive digital and government services including passport, Aadhaar, PAN, exam applications, and more.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a5f7a;
+            --primary-dark: #0d3b4d;
+            --primary-light: #2a8fb5;
+            --secondary: #ff7b54;
+            --secondary-dark: #e86a3d;
+            --accent: #57cc99;
+            --accent-dark: #38a179;
+            --light: #f8f9fa;
+            --dark: #1a1a2e;
+            --gray: #6c757d;
+            --gray-light: #e9ecef;
+            --success: #28a745;
+            --warning: #ffc107;
+            --danger: #dc3545;
+            --gold: #ffd166;
+            --purple: #9d4edd;
+            --pink: #ff5d8f;
+            --shadow-sm: 0 2px 15px rgba(0, 0, 0, 0.08);
+            --shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+            --shadow-lg: 0 25px 60px rgba(0, 0, 0, 0.15);
+            --transition-fast: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            --border-radius: 16px;
+            --border-radius-lg: 24px;
+            --border-radius-xl: 32px;
+            --whatsapp: #25D366;
+            --whatsapp-dark: #128C7E;
+            --glass-bg: rgba(255, 255, 255, 0.1);
+            --glass-border: rgba(255, 255, 255, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.7;
+            color: var(--dark);
+            overflow-x: hidden;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            min-height: 100vh;
+            opacity: 0;
+            animation: fadeInBody 1s ease forwards;
+        }
+
+        @keyframes fadeInBody {
+            to { opacity: 1; }
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        @media (min-width: 576px) {
+            .container { padding: 0 25px; }
+        }
+
+        @media (min-width: 768px) {
+            .container { padding: 0 30px; }
+        }
+
+        @media (min-width: 992px) {
+            .container { padding: 0 40px; }
+        }
+
+        @media (min-width: 1200px) {
+            .container { padding: 0 50px; }
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            z-index: 1000;
+            padding: 15px 0;
+            transition: var(--transition-fast);
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.08);
+            transform: translateY(-100%);
+            animation: slideDown 0.8s ease forwards 0.3s;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        @keyframes slideDown {
+            to { transform: translateY(0); }
+        }
+
+        .navbar.scrolled {
+            padding: 10px 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        @media (min-width: 768px) {
+            .nav-container { padding: 0 30px; }
+        }
+
+        /* Logo styling for professional look */
+        .logo {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-decoration: none;
+            color: var(--primary);
+            font-size: 1.8rem;
+            font-weight: 900;
+            transition: var(--transition);
+            line-height: 1.2;
+        }
+
+        .logo:hover {
+            transform: translateY(-2px);
+        }
+
+        .logo img {
+            height: 70px;
+            width: auto;
+            display: block;
+        }
+
+        .logo .subtext {
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            color: var(--primary-dark);
+            background: linear-gradient(135deg, var(--secondary), var(--pink));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-top: 2px;
+            text-transform: uppercase;
+        }
+
+        .navbar:hover .logo .subtext {
+            color: var(--secondary);
+        }
+
+        .nav-menu {
+            display: none;
+            list-style: none;
+        }
+
+        @media (min-width: 992px) {
+            .nav-menu {
+                display: flex;
+                gap: 5px;
+            }
+        }
+
+        .nav-link {
+            color: var(--primary);
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 50px;
+            transition: var(--transition-fast);
+            font-weight: 500;
+            position: relative;
+            overflow: hidden;
+            background: transparent;
+            border: 2px solid transparent;
+            font-size: 0.9rem;
+        }
+
+        @media (min-width: 1200px) {
+            .nav-link {
+                padding: 12px 25px;
+                font-size: 1rem;
+            }
+        }
+
+        .nav-link::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--secondary), var(--pink));
+            opacity: 0;
+            transition: var(--transition);
+            z-index: -1;
+        }
+
+        .nav-link:hover {
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(255, 123, 84, 0.3);
+        }
+
+        .nav-link:hover::before {
+            opacity: 1;
+        }
+
+        .nav-link.active {
+            background: linear-gradient(135deg, var(--secondary), var(--pink));
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 10px 30px rgba(255, 123, 84, 0.3);
+        }
+
+        /* Mobile Menu */
+        .hamburger {
+            display: block;
+            cursor: pointer;
+            background: none;
+            border: none;
+            width: 40px;
+            height: 40px;
+            position: relative;
+            z-index: 1001;
+            border-radius: 10px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            box-shadow: 0 5px 20px rgba(26, 95, 122, 0.3);
+            transition: var(--transition);
+        }
+
+        @media (min-width: 992px) {
+            .hamburger { display: none; }
+        }
+
+        .hamburger:hover {
+            background: linear-gradient(135deg, var(--secondary), var(--pink));
+            transform: rotate(90deg);
+        }
+
+        .hamburger span {
+            display: block;
+            width: 24px;
+            height: 3px;
+            background: white;
+            border-radius: 3px;
+            transition: var(--transition-fast);
+            position: absolute;
+            left: 8px;
+        }
+
+        .hamburger span:nth-child(1) { top: 12px; }
+        .hamburger span:nth-child(2) { top: 18px; }
+        .hamburger span:nth-child(3) { bottom: 12px; }
+
+        .hamburger.active {
+            background: linear-gradient(135deg, var(--secondary), var(--pink));
+        }
+
+        .hamburger.active span:nth-child(1) {
+            top: 18px;
+            transform: rotate(45deg);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            bottom: 18px;
+            transform: rotate(-45deg);
+        }
+
+        /* Mobile Menu Panel */
+        .nav-menu.mobile-active {
+            display: flex;
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 280px;
+            height: 100vh;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(30px);
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            padding-top: 100px;
+            transition: var(--transition);
+            box-shadow: -5px 0 50px rgba(0, 0, 0, 0.15);
+            z-index: 1000;
+            overflow-y: auto;
+        }
+
+        .nav-menu.mobile-active li {
+            width: 100%;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .nav-menu.mobile-active .nav-link {
+            display: block;
+            width: 90%;
+            margin: 0 auto;
+            padding: 15px 20px;
+            font-size: 1.1rem;
+            border-radius: 15px;
+            border: 2px solid transparent;
+        }
+
+        /* Services Hero Section */
+        .services-hero {
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding: 120px 0 60px;
+            background: linear-gradient(rgba(26, 26, 46, 0.9), rgba(26, 95, 122, 0.8)), url(images/home_hero.png);
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        @media (min-width: 768px) {
+            .services-hero {
+                padding: 150px 0 80px;
+                min-height: 70vh;
+            }
+        }
+
+        .services-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(
+                45deg,
+                rgba(26, 95, 122, 0.4) 0%,
+                rgba(42, 143, 181, 0.3) 25%,
+                rgba(255, 123, 84, 0.35) 50%,
+                rgba(157, 78, 221, 0.3) 75%,
+                rgba(26, 95, 122, 0.4) 100%
+            );
+            animation: gradientShift 15s ease infinite;
+            background-size: 400% 400%;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .services-hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+            animation: fadeInUp 1s ease-out 0.3s both;
+        }
+
+        .services-hero-title {
+            font-size: 2rem;
+            color: white;
+            margin-bottom: 15px;
+            line-height: 1.1;
+            font-weight: 900;
+            text-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        @media (min-width: 576px) {
+            .services-hero-title { font-size: 2.5rem; }
+        }
+
+        @media (min-width: 768px) {
+            .services-hero-title { font-size: 3rem; }
+        }
+
+        @media (min-width: 992px) {
+            .services-hero-title { font-size: 3.5rem; }
+        }
+
+        @media (min-width: 1200px) {
+            .services-hero-title { font-size: 4rem; }
+        }
+
+        .services-hero-subtitle {
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 30px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+            font-weight: 300;
+            padding: 0 15px;
+        }
+
+        @media (min-width: 576px) {
+            .services-hero-subtitle { font-size: 1.1rem; }
+        }
+
+        @media (min-width: 768px) {
+            .services-hero-subtitle { 
+                font-size: 1.2rem; 
+                margin-bottom: 40px;
+                padding: 0;
+            }
+        }
+
+        @media (min-width: 992px) {
+            .services-hero-subtitle { font-size: 1.3rem; }
+        }
+
+        .services-count {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            padding: 10px 20px;
+            border-radius: 50px;
+            color: white;
+            font-weight: 600;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-size: 0.8rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        @media (min-width: 576px) {
+            .services-count {
+                font-size: 0.85rem;
+                padding: 12px 25px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .services-count {
+                font-size: 0.9rem;
+                letter-spacing: 1px;
+            }
+        }
+
+        /* Modern Category Tabs */
+        .modern-category-tabs {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 40px;
+            padding: 0 15px;
+            max-width: 1200px;
+            margin: 0 auto 40px;
+        }
+
+        @media (min-width: 768px) {
+            .modern-category-tabs { 
+                gap: 15px; 
+                margin-bottom: 50px;
+                padding: 0;
+            }
+        }
+
+        .modern-tab-btn {
+            padding: 14px 28px;
+            background: white;
+            color: var(--dark);
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            box-shadow: var(--shadow-sm);
+            border: 2px solid transparent;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.9rem;
+            white-space: nowrap;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .modern-tab-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--primary-light), var(--purple));
+            opacity: 0;
+            transition: var(--transition);
+            z-index: 1;
+        }
+
+        .modern-tab-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+            color: white;
+        }
+
+        .modern-tab-btn:hover::before {
+            opacity: 1;
+        }
+
+        .modern-tab-btn.active {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            border-color: rgba(255, 255, 255, 0.3);
+            box-shadow: 0 10px 30px rgba(26, 95, 122, 0.3);
+            position: relative;
+        }
+
+        .modern-tab-btn.active::before {
+            display: none;
+        }
+
+        .modern-tab-btn i {
+            font-size: 1.1rem;
+            z-index: 2;
+            position: relative;
+        }
+
+        .modern-tab-btn span {
+            z-index: 2;
+            position: relative;
+        }
+
+        /* Complete Services Grid */
+        .complete-services-section {
+            padding: 60px 0;
+            background: var(--light);
+        }
+
+        @media (min-width: 768px) {
+            .complete-services-section { padding: 80px 0; }
+        }
+
+        @media (min-width: 992px) {
+            .complete-services-section { padding: 100px 0; }
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        @media (min-width: 768px) {
+            .section-header { margin-bottom: 50px; }
+        }
+
+        @media (min-width: 992px) {
+            .section-header { margin-bottom: 60px; }
+        }
+
+        .section-subtitle {
+            display: inline-block;
+            color: var(--secondary);
+            font-weight: 700;
+            font-size: 0.85rem;
+            margin-bottom: 15px;
+            background: rgba(255, 123, 84, 0.1);
+            padding: 10px 20px;
+            border-radius: 50px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            position: relative;
+            overflow: hidden;
+        }
+
+        @media (min-width: 576px) {
+            .section-subtitle { 
+                font-size: 0.9rem; 
+                padding: 12px 25px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .section-subtitle { 
+                font-size: 1rem; 
+                letter-spacing: 2px;
+                margin-bottom: 20px;
+            }
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: var(--dark);
+            margin-bottom: 20px;
+            line-height: 1.1;
+            position: relative;
+            font-weight: 900;
+            letter-spacing: -0.5px;
+            padding: 0 10px;
+        }
+
+        @media (min-width: 576px) {
+            .section-title { 
+                font-size: 2.2rem; 
+                padding: 0;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .section-title { 
+                font-size: 2.5rem; 
+                margin-bottom: 25px;
+            }
+        }
+
+        @media (min-width: 992px) {
+            .section-title { 
+                font-size: 2.8rem; 
+                margin-bottom: 30px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .section-title { 
+                font-size: 3.2rem; 
+                letter-spacing: -1px;
+            }
+        }
+
+        .section-title .highlight {
+            position: relative;
+            background: linear-gradient(135deg, var(--primary), var(--purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .section-description {
+            max-width: 700px;
+            margin: 0 auto;
+            color: var(--gray);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            font-weight: 300;
+            padding: 0 15px;
+        }
+
+        @media (min-width: 576px) {
+            .section-description { 
+                font-size: 1rem; 
+                line-height: 1.7;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .section-description { 
+                font-size: 1.1rem; 
+                line-height: 1.8;
+                padding: 0;
+            }
+        }
+
+        @media (min-width: 992px) {
+            .section-description { font-size: 1.2rem; }
+        }
+
+        /* Services Grid Container */
+        .services-grid-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        @media (min-width: 768px) {
+            .services-grid-container { 
+                grid-template-columns: repeat(2, 1fr); 
+                gap: 30px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .services-grid-container { 
+                grid-template-columns: repeat(3, 1fr); 
+                gap: 35px;
+            }
+        }
+
+        /* Modern Service Card */
+        .modern-service-card {
+            background: white;
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .modern-service-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .modern-service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--secondary), var(--accent), var(--purple));
+            z-index: 1;
+        }
+
+        .modern-card-header {
+            padding: 30px 30px 20px;
+            position: relative;
+            background: linear-gradient(135deg, rgba(26, 95, 122, 0.05), rgba(42, 143, 181, 0.05));
+        }
+
+        .modern-card-icon {
+            width: 70px;
+            height: 70px;
+            background: white;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            color: white;
+            transition: var(--transition);
+            box-shadow: 0 10px 30px rgba(26, 95, 122, 0.15);
+            overflow: hidden;
+            border: 2px solid var(--primary-light);
+        }
+
+        .modern-card-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .modern-service-card:hover .modern-card-icon {
+            transform: rotate(10deg) scale(1.1);
+            box-shadow: 0 15px 40px rgba(255, 123, 84, 0.25);
+            border-color: var(--secondary);
+        }
+
+        .modern-service-card:hover .modern-card-icon img {
+            transform: scale(1.1);
+        }
+
+        .modern-card-title {
+            font-size: 1.5rem;
+            color: var(--dark);
+            font-weight: 800;
+            line-height: 1.3;
+            margin-bottom: 15px;
+            position: relative;
+        }
+
+        .modern-card-title::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--secondary), var(--accent));
+            border-radius: 3px;
+        }
+
+        .modern-card-content {
+            padding: 0 30px 30px;
+            flex-grow: 1;
+        }
+
+        .modern-service-list {
+            list-style: none;
+            margin-top: 15px;
+        }
+
+        .modern-service-item {
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            transition: var(--transition-fast);
+        }
+
+        .modern-service-item:hover {
+            transform: translateX(5px);
+            border-bottom-color: var(--secondary);
+        }
+
+        .modern-service-item:last-child {
+            border-bottom: none;
+        }
+
+        .modern-service-item i {
+            color: var(--accent);
+            font-size: 0.9rem;
+            margin-top: 4px;
+            flex-shrink: 0;
+        }
+
+        .modern-service-name {
+            font-weight: 600;
+            color: var(--dark);
+            margin-bottom: 4px;
+            font-size: 0.95rem;
+        }
+
+        .modern-service-desc {
+            font-size: 0.85rem;
+            color: var(--gray);
+            line-height: 1.5;
+        }
+
+        .modern-sub-service {
+            margin-left: 25px;
+            padding: 8px 0;
+            font-size: 0.85rem;
+            color: var(--gray);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .modern-sub-service i {
+            color: var(--purple);
+            font-size: 0.7rem;
+        }
+
+        .modern-card-footer {
+            padding: 20px 30px;
+            background: rgba(248, 249, 250, 0.8);
+            border-top: 1px solid var(--gray-light);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        @media (min-width: 576px) {
+            .modern-card-footer {
+                flex-direction: row;
+                justify-content: space-between;
+                gap: 12px;
+            }
+        }
+
+        .modern-card-btn {
+            padding: 15px 25px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            border: none;
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            text-decoration: none;
+            text-align: center;
+            width: 100%;
+        }
+
+        @media (min-width: 576px) {
+            .modern-card-btn { 
+                font-size: 0.9rem; 
+                padding: 15px 20px;
+                width: auto;
+                flex: 1;
+            }
+        }
+
+        .modern-card-btn:hover {
+            background: linear-gradient(135deg, var(--secondary), var(--pink));
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(255, 123, 84, 0.3);
+        }
+
+        /* WhatsApp Specific Button */
+        .modern-card-btn.whatsapp-btn {
+            background: linear-gradient(135deg, var(--whatsapp), var(--whatsapp-dark));
+        }
+
+        .modern-card-btn.whatsapp-btn:hover {
+            background: linear-gradient(135deg, #128C7E, #075E54);
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.3);
+        }
+
+        /* Phone Specific Button */
+        .modern-card-btn.phone-btn {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+        }
+
+        .modern-card-btn.phone-btn:hover {
+            background: linear-gradient(135deg, var(--secondary), var(--pink));
+        }
+
+        .modern-card-btn i {
+            font-size: 1rem;
+        }
+
+        .modern-card-btn span {
+            display: inline-block;
+        }
+
+        /* CTA Section */
+        .services-cta {
+            padding: 60px 0;
+            background: linear-gradient(135deg, #1a1a2e 0%, #1a1a2e 100%);
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .services-cta { padding: 80px 0; }
+        }
+
+        @media (min-width: 992px) {
+            .services-cta { padding: 100px 0; }
+        }
+
+        .services-cta::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(255, 123, 84, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(26, 95, 122, 0.15) 0%, transparent 50%);
+        }
+
+        .services-cta h2 {
+            font-size: 1.8rem;
+            color: white;
+            margin-bottom: 20px;
+            font-weight: 900;
+            line-height: 1.1;
+            position: relative;
+            z-index: 2;
+            padding: 0 15px;
+        }
+
+        @media (min-width: 576px) {
+            .services-cta h2 { font-size: 2.2rem; }
+        }
+
+        @media (min-width: 768px) {
+            .services-cta h2 { 
+                font-size: 2.5rem; 
+                margin-bottom: 25px;
+                padding: 0;
+            }
+        }
+
+        @media (min-width: 992px) {
+            .services-cta h2 { 
+                font-size: 2.8rem; 
+                margin-bottom: 30px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .services-cta h2 { font-size: 3.2rem; }
+        }
+
+        .services-cta p {
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.6;
+            margin-bottom: 30px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            position: relative;
+            z-index: 2;
+            padding: 0 15px;
+        }
+
+        @media (min-width: 576px) {
+            .services-cta p { 
+                font-size: 1rem; 
+                line-height: 1.7;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .services-cta p { 
+                font-size: 1.1rem; 
+                line-height: 1.8;
+                margin-bottom: 40px;
+                padding: 0;
+            }
+        }
+
+        @media (min-width: 992px) {
+            .services-cta p { 
+                font-size: 1.2rem; 
+                margin-bottom: 50px;
+            }
+        }
+
+        .cta-buttons {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            padding: 0 15px;
+        }
+
+        @media (min-width: 576px) {
+            .cta-buttons { 
+                flex-direction: row; 
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 20px;
+                padding: 0;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .cta-buttons { gap: 25px; }
+        }
+
+           .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 25px;
+            background: white;
+            color: var(--dark);
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: var(--transition);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            border: 2px solid transparent;
+        }
+
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--secondary), var(--pink));
+            opacity: 0;
+            transition: var(--transition);
+            z-index: -1;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-8px) scale(1.05);
+            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.4);
+            color: white;
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+
+        .cta-button:hover::before {
+            opacity: 1;
+        }
+
+        .cta-button.whatsapp {
+            background: var(--whatsapp);
+            color: white;
+        }
+
+        .cta-button.whatsapp:hover {
+            background: #128C7E;
+        }
+
+        .cta-button.services {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .cta-button.services:hover {
+            background: white;
+            color: var(--dark);
+        }
+
+        .cta-button i {
+            font-size: 1.3rem;
+            transition: var(--transition);
+        }
+
+        .cta-button:hover i {
+            transform: translateX(5px);
+        }
+
+        /* Footer */
+        .footer {
+            position: relative;
+            color: white;
+            padding: 50px 0 20px;
+            overflow: hidden;
+        }
+
+        @media (min-width: 768px) {
+            .footer { padding: 60px 0 25px; }
+        }
+
+        @media (min-width: 992px) {
+            .footer { padding: 80px 0 30px; }
+        }
+
+        .footer-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url(images/about_hero.png);
+            background-size: cover;
+            background-position: center;
+            z-index: -2;
+        }
+
+        .footer-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(rgba(17, 18, 18, 0.85),rgba(48, 55, 73, 0.85));
+            backdrop-filter: blur(1px);
+            z-index: -1;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--secondary), var(--accent));
+            z-index: 1;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+        @media (min-width: 576px) {
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 30px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .footer-content {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 35px;
+                margin-bottom: 45px;
+            }
+        }
+
+        @media (min-width: 992px) {
+            .footer-content {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 40px;
+                margin-bottom: 50px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .footer-content {
+                gap: 50px;
+                margin-bottom: 60px;
+            }
+        }
+
+        /* Footer logo styling for image */
+        .footer-logo {
+            margin-bottom: 20px;
+        }
+        .footer-logo img {
+            max-height: 100px;
+            width: auto;
+            display: block;
+        }
+
+        .footer-about p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 20px;
+            line-height: 1.7;
+            font-size: 0.9rem;
+        }
+
+        @media (min-width: 576px) {
+            .footer-about p { font-size: 0.95rem; }
+        }
+
+        @media (min-width: 768px) {
+            .footer-about p { 
+                line-height: 1.8; 
+                margin-bottom: 25px;
+            }
+        }
+
+        .footer-links h4,
+        .footer-services h4,
+        .footer-social h4 {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            position: relative;
+            padding-bottom: 8px;
+        }
+
+        @media (min-width: 576px) {
+            .footer-links h4,
+            .footer-services h4,
+            .footer-social h4 { font-size: 1.2rem; }
+        }
+
+        @media (min-width: 768px) {
+            .footer-links h4,
+            .footer-services h4,
+            .footer-social h4 { 
+                font-size: 1.3rem; 
+                margin-bottom: 22px;
+            }
+        }
+
+        @media (min-width: 992px) {
+            .footer-links h4,
+            .footer-services h4,
+            .footer-social h4 { 
+                font-size: 1.4rem; 
+                margin-bottom: 25px;
+                padding-bottom: 10px;
+            }
+        }
+
+        .footer-links h4::after,
+        .footer-services h4::after,
+        .footer-social h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: var(--secondary);
+            border-radius: 3px;
+        }
+
+        @media (min-width: 992px) {
+            .footer-links h4::after,
+            .footer-services h4::after,
+            .footer-social h4::after { width: 50px; }
+        }
+
+        .footer-links ul,
+        .footer-services ul {
+            list-style: none;
+        }
+
+        .footer-links li,
+        .footer-services li {
+            margin-bottom: 10px;
+        }
+
+        @media (min-width: 768px) {
+            .footer-links li,
+            .footer-services li { margin-bottom: 12px; }
+        }
+
+        .footer-links a,
+        .footer-services a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: var(--transition-fast);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+        }
+
+        @media (min-width: 576px) {
+            .footer-links a,
+            .footer-services a { font-size: 0.95rem; }
+        }
+
+        @media (min-width: 768px) {
+            .footer-links a,
+            .footer-services a { gap: 10px; }
+        }
+
+        .footer-links a:hover,
+        .footer-services a:hover {
+            color: var(--gold);
+            transform: translateX(5px);
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        @media (min-width: 576px) {
+            .social-icons { gap: 14px; }
+        }
+
+        @media (min-width: 768px) {
+            .social-icons { 
+                gap: 15px; 
+                margin-bottom: 25px;
+            }
+        }
+
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        @media (min-width: 576px) {
+            .social-icons a { 
+                width: 42px; 
+                height: 42px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .social-icons a { 
+                width: 45px; 
+                height: 45px;
+                font-size: 1.2rem;
+            }
+        }
+
+        .social-icons a:hover {
+            background: var(--secondary);
+            transform: translateY(-5px);
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        @media (min-width: 768px) {
+            .contact-info { gap: 20px; }
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        @media (min-width: 576px) {
+            .contact-item { gap: 14px; }
+        }
+
+        @media (min-width: 768px) {
+            .contact-item { gap: 15px; }
+        }
+
+        .contact-item i {
+            color: var(--gold);
+            font-size: 1rem;
+            margin-top: 4px;
+        }
+
+        @media (min-width: 768px) {
+            .contact-item i { 
+                font-size: 1.2rem; 
+                margin-top: 5px;
+            }
+        }
+
+        .contact-item h5 {
+            color: white;
+            margin-bottom: 3px;
+            font-size: 0.9rem;
+        }
+
+        @media (min-width: 576px) {
+            .contact-item h5 { font-size: 0.95rem; }
+        }
+
+        @media (min-width: 768px) {
+            .contact-item h5 { 
+                font-size: 1rem; 
+                margin-bottom: 5px;
+            }
+        }
+
+        .contact-item p,
+        .contact-item a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: var(--transition-fast);
+            font-size: 0.85rem;
+            line-height: 1.5;
+        }
+
+        @media (min-width: 576px) {
+            .contact-item p,
+            .contact-item a { font-size: 0.9rem; }
+        }
+
+        @media (min-width: 768px) {
+            .contact-item p,
+            .contact-item a { 
+                font-size: 0.95rem; 
+                line-height: 1.6;
+            }
+        }
+
+        .contact-item a:hover {
+            color: var(--gold);
+        }
+
+        .open-status {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #4cd964;
+            font-weight: 500;
+            padding: 10px 15px;
+            background: rgba(76, 217, 100, 0.15);
+            border-radius: var(--border-radius);
+            border-left: 4px solid #4cd964;
+            backdrop-filter: blur(5px);
+            font-size: 0.85rem;
+            margin-top: 10px;
+        }
+
+        @media (min-width: 576px) {
+            .open-status { 
+                font-size: 0.9rem; 
+                padding: 12px 18px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .open-status { 
+                padding: 12px 20px; 
+                font-size: 0.95rem;
+            }
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.8rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        @media (min-width: 576px) {
+            .footer-bottom { 
+                font-size: 0.85rem; 
+                padding-top: 30px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .footer-bottom { font-size: 0.9rem; }
+        }
+
+        @media (min-width: 992px) {
+            .footer-bottom { font-size: 0.95rem; }
+        }
+
+        .footer-bottom p:first-child {
+            margin-bottom: 8px;
+        }
+
+        @media (min-width: 768px) {
+            .footer-bottom p:first-child { margin-bottom: 10px; }
+        }
+
+        /* Floating Buttons */
+        .whatsapp-float {
+            position: fixed;
+            width: 55px;
+            height: 55px;
+            bottom: 20px;
+            right: 20px;
+            background: linear-gradient(135deg, var(--whatsapp), #128C7E);
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 24px;
+            box-shadow: 0 15px 40px rgba(37, 211, 102, 0.5);
+            z-index: 999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+            animation: float 3s ease-in-out infinite;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            text-decoration: none;
+        }
+
+        @media (min-width: 576px) {
+            .whatsapp-float { 
+                width: 60px; 
+                height: 60px;
+                font-size: 26px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .whatsapp-float { 
+                width: 65px; 
+                height: 65px;
+                font-size: 28px;
+                bottom: 25px;
+                right: 25px;
+            }
+        }
+
+        @media (min-width: 992px) {
+            .whatsapp-float { 
+                width: 70px; 
+                height: 70px;
+                font-size: 32px;
+                bottom: 30px;
+                right: 30px;
+            }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0); }
+            50% { transform: translateY(-10px) rotate(5deg); }
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1) rotate(10deg);
+            box-shadow: 0 20px 50px rgba(37, 211, 102, 0.7);
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 90px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--secondary), var(--pink));
+            color: white;
+            border: none;
+            border-radius: 50%;
+            font-size: 1.2rem;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            z-index: 997;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 15px 40px rgba(255, 123, 84, 0.4);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        @media (min-width: 576px) {
+            .back-to-top { 
+                width: 52px; 
+                height: 52px;
+                bottom: 95px;
+                right: 22px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .back-to-top { 
+                width: 55px; 
+                height: 55px;
+                font-size: 1.3rem;
+                bottom: 100px;
+                right: 25px;
+            }
+        }
+
+        @media (min-width: 992px) {
+            .back-to-top { 
+                width: 60px; 
+                height: 60px;
+                font-size: 1.4rem;
+                bottom: 110px;
+                right: 28px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .back-to-top { 
+                width: 65px; 
+                height: 65px;
+                font-size: 1.5rem;
+                bottom: 120px;
+                right: 30px;
+            }
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+            animation: float 3s ease-in-out infinite;
+            animation-delay: 0.5s;
+        }
+
+        .back-to-top:hover {
+            transform: scale(1.1);
+            box-shadow: 0 20px 50px rgba(255, 123, 84, 0.6);
+        }
+
+        /* Mobile Menu Overlay */
+        .nav-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(5px);
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+
+        .nav-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Loading Bar */
+        .loading-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--secondary), var(--accent), var(--pink));
+            z-index: 9999;
+            transition: width 0.3s ease;
+        }
+
+        /* Smooth Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        @media (min-width: 768px) {
+            ::-webkit-scrollbar { width: 10px; }
+        }
+
+        @media (min-width: 992px) {
+            ::-webkit-scrollbar { width: 12px; }
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, var(--primary), var(--secondary));
+            border-radius: 10px;
+            transition: var(--transition-fast);
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, var(--primary-dark), var(--secondary-dark));
+        }
+
+        ::selection {
+            background: rgba(26, 95, 122, 0.3);
+            color: var(--primary-dark);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Fallback for missing images */
+        .service-image-fallback {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            margin: 0 auto 15px;
+        }
+        
+        /* Image loading states */
+        .service-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .service-image.loading {
+            opacity: 0.3;
+        }
+        
+        .service-image.error {
+            display: none;
+        }
+        
+        .service-image.error + .service-image-fallback {
+            display: flex;
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Bar -->
+    <div class="loading-bar" id="loadingBar"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo2.png" alt="Sri Vaasan Logo">
+                <div class="subtext">Browsing & E-Sevai Maiyam</div>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link active">Services</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="nav-overlay"></div>
+
+    <!-- Services Hero Section -->
+    <section class="services-hero">
+        <div class="container services-hero-content">
+            <div class="services-count">
+                <i class="fas fa-star"></i> Complete Service Portfolio
+            </div>
+            <h1 class="services-hero-title">
+                All Our <span style="color: var(--gold);">Premium Services</span> Listed
+            </h1>
+            <p class="services-hero-subtitle">
+                Explore our complete range of 60+ premium digital and government services designed to meet all your needs with precision and reliability.
+            </p>
+        </div>
+    </section>
+
+    <!-- Complete Services Section -->
+    <section class="complete-services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle" data-aos="fade-up">Complete Service List</div>
+                <h2 class="section-title" data-aos="fade-up">All Our <span class="highlight">Services</span> in One Place</h2>
+                <p class="section-description" data-aos="fade-up">From passport services to exam applications, we provide comprehensive solutions for all your digital and government service needs.</p>
+            </div>
+
+            <!-- Modern Category Tabs -->
+            <div class="modern-category-tabs" data-aos="fade-up">
+                <a href="#passport" class="modern-tab-btn active">
+                    <i class="fas fa-passport"></i>
+                    <span>Passport</span>
+                </a>
+                <a href="#printing" class="modern-tab-btn">
+                    <i class="fas fa-print"></i>
+                    <span>Print & Scan</span>
+                </a>
+                <a href="#aadhaar" class="modern-tab-btn">
+                    <i class="fas fa-id-card"></i>
+                    <span>Aadhaar</span>
+                </a>
+                <a href="#tnega" class="modern-tab-btn">
+                     <i class="fa-solid fa-award" ></i>
+                    <span>TNEGA</span>
+                </a>
+                <a href="#tneb" class="modern-tab-btn">
+                    <i class="fas fa-bolt"></i>
+                    <span>TNEB</span>
+                </a>
+                <a href="#exam" class="modern-tab-btn">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Exams</span>
+                </a>
+            </div>
+
+            <!-- Services Grid Container -->
+            <div class="services-grid-container">
+                
+                <!-- 1. Passport Service -->
+                <div class="modern-service-card" id="passport" data-aos="fade-up">
+                    <div class="modern-card-header">
+                        <div class="modern-card-icon">
+                            <img src="images/PASSPORT.jpg.jpeg" alt="Passport Services" class="service-image">
+                            
+                        </div>
+                        <h3 class="modern-card-title">Passport Services</h3>
+                    </div>
+                    <div class="modern-card-content">
+                        <ul class="modern-service-list">
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">New Passport Application</div>
+                                    <div class="modern-service-desc">We provide Normal and Tatkal (PP) Appointment booking, online form filling, and complete support for new passport applications.</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Passport Renewal</div>
+                                    <div class="modern-service-desc">Renewal services for expiring passports</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Police Clearance Certificate (PCC)</div>
+                                    <div class="modern-service-desc">PCC application for visa and immigration</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modern-card-footer">
+                        <a href="tel:+919944558484" class="modern-card-btn phone-btn">
+                            <i class="fas fa-phone"></i> <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20Passport%20Services" 
+                           class="modern-card-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 2. Print Out and Xerox -->
+                <div class="modern-service-card" id="printing" data-aos="fade-up">
+                    <div class="modern-card-header">
+                        <div class="modern-card-icon">
+                            <img src="images/PRINT AND SCAN.jpg.jpeg" alt="Print & Scan Services" class="service-image">
+                            
+                        </div>
+                        <h3 class="modern-card-title">Print & Scan Services</h3>
+                    </div>
+                    <div class="modern-card-content">
+                        <ul class="modern-service-list">
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Black & White Printing (Laser)</div>
+                                    <div class="modern-service-desc">High-quality black and white laser printing</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Color Printing (Laser)</div>
+                                    <div class="modern-service-desc">Vibrant color laser printing</div>
+                                    <div class="modern-sub-service"><i class="fas fa-caret-right"></i> A4 Size</div>
+                                    <div class="modern-sub-service"><i class="fas fa-caret-right"></i> Legal Size</div>
+                                    <div class="modern-sub-service"><i class="fas fa-caret-right"></i> A3 Size</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Passport Size Photo Print</div>
+                                    <div class="modern-service-desc">Professional passport photo printing</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modern-card-footer">
+                        <a href="tel:+919944558484" class="modern-card-btn phone-btn">
+                            <i class="fas fa-phone"></i> <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20Printing%20Services" 
+                           class="modern-card-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3. Scanning Services -->
+                <div class="modern-service-card" data-aos="fade-up">
+                    <div class="modern-card-header">
+                        <div class="modern-card-icon">
+                            <img src="images/SCAN.jpg.jpeg" alt="Scanning Services" class="service-image">
+                           
+                        </div>
+                        <h3 class="modern-card-title">Scanning Services</h3>
+                    </div>
+                    <div class="modern-card-content">
+                        <ul class="modern-service-list">
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Color Scanning</div>
+                                    <div class="modern-service-desc">High-resolution color scanning</div>
+                                    <div class="modern-sub-service"><i class="fas fa-caret-right"></i> A4 Size</div>
+                                    <div class="modern-sub-service"><i class="fas fa-caret-right"></i> Legal Size</div>
+                                    <div class="modern-sub-service"><i class="fas fa-caret-right"></i> A3 Size</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modern-card-footer">
+                        <a href="tel:+919944558484" class="modern-card-btn phone-btn">
+                            <i class="fas fa-phone"></i> <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20Scanning%20Services" 
+                           class="modern-card-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 4. Aadhaar Services -->
+                <div class="modern-service-card" id="aadhaar" data-aos="fade-up">
+                    <div class="modern-card-header">
+                        <div class="modern-card-icon">
+                            <img src="images/AADHAAR.jpg.jpeg" alt="Aadhaar Services" class="service-image">
+                            
+                        </div>
+                        <h3 class="modern-card-title">Aadhaar Services</h3>
+                    </div>
+                    <div class="modern-card-content">
+                        <ul class="modern-service-list">
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Original Aadhaar Print (300 GSM)</div>
+                                    <div class="modern-service-desc">Premium quality printing on 300 GSM board</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Aadhaar PVC Card Print</div>
+                                    <div class="modern-service-desc">Durable PVC card within 10 minutes</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modern-card-footer">
+                        <a href="tel:+919944558484" class="modern-card-btn phone-btn">
+                            <i class="fas fa-phone"></i> <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20Aadhaar%20Services" 
+                           class="modern-card-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 5. TNEGA Services -->
+                <div class="modern-service-card" id="tnega" data-aos="fade-up">
+                    <div class="modern-card-header">
+                        <div class="modern-card-icon">
+                            <img src="images/TNEGA SERVICE.jpg.jpeg" alt="TNEGA Services" class="service-image">
+                            
+                        </div>
+                        <h3 class="modern-card-title">TNEGA Services</h3>
+                    </div>
+                    <div class="modern-card-content">
+                        <ul class="modern-service-list">
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Income Certificate</div>
+                                    <div class="modern-service-desc">Apply for income certificate</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Native Certificate</div>
+                                    <div class="modern-service-desc">Native certificate application</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Community Certificate</div>
+                                    <div class="modern-service-desc">SC/ST/OBC community certificate</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">OBC Certificate</div>
+                                    <div class="modern-service-desc">Other Backward Classes certificate</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">First Graduate Certificate</div>
+                                    <div class="modern-service-desc">First graduate scholarship certificate</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Unmarried Certificate</div>
+                                    <div class="modern-service-desc">Unmarried status certificate</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Legal Heir Certificate</div>
+                                    <div class="modern-service-desc">Legal heir documentation</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Widow Certificate</div>
+                                    <div class="modern-service-desc">Widow status certificate</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modern-card-footer">
+                        <a href="tel:+919944558484" class="modern-card-btn phone-btn">
+                            <i class="fas fa-phone"></i> <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20TNEGA%20Services" 
+                           class="modern-card-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 6. TNEB Services -->
+                <div class="modern-service-card" id="tneb" data-aos="fade-up">
+                    <div class="modern-card-header">
+                        <div class="modern-card-icon">
+                            <img src="images/TNEB SERVICES.jpg.jpeg" alt="TNEB Services" class="service-image">
+                           
+                        </div>
+                        <h3 class="modern-card-title">TNEB Services</h3>
+                    </div>
+                    <div class="modern-card-content">
+                        <ul class="modern-service-list">
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Bill Payment</div>
+                                    <div class="modern-service-desc">Electricity bill payment services</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">New Service Connection</div>
+                                    <div class="modern-service-desc">Apply for new electricity connection</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Temporary Service Connection</div>
+                                    <div class="modern-service-desc">Construction service connection</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Name Change</div>
+                                    <div class="modern-service-desc">Change name on electricity connection</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Traffic Change</div>
+                                    <div class="modern-service-desc">Change traffic/tariff category</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Meter Shifting</div>
+                                    <div class="modern-service-desc">Shift electricity meter location</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Load Reduction/Increase</div>
+                                    <div class="modern-service-desc">Change sanctioned load capacity</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modern-card-footer">
+                        <a href="tel:+919944558484" class="modern-card-btn phone-btn">
+                            <i class="fas fa-phone"></i> <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20TNEB%20Services" 
+                           class="modern-card-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 7. Municipal Services -->
+                <div class="modern-service-card" data-aos="fade-up">
+                    <div class="modern-card-header">
+                        <div class="modern-card-icon">
+                            <img src="images/MUNICIPAL SERVICES.jpg.jpeg" alt="Municipal Services" class="service-image">
+                            
+                        </div>
+                        <h3 class="modern-card-title">Municipal Services</h3>
+                    </div>
+                    <div class="modern-card-content">
+                        <ul class="modern-service-list">
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Property Tax Payment</div>
+                                    <div class="modern-service-desc">Pay property tax online</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Water Supply Payment</div>
+                                    <div class="modern-service-desc">Municipal water bill payment</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Underground Drainage Payment</div>
+                                    <div class="modern-service-desc">UGD charges payment</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Trade License Payment</div>
+                                    <div class="modern-service-desc">Trade license fee payment</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modern-card-footer">
+                        <a href="tel:+919944558484" class="modern-card-btn phone-btn">
+                            <i class="fas fa-phone"></i> <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20Municipal%20Services" 
+                           class="modern-card-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 8. PAN Card Services -->
+                <div class="modern-service-card" data-aos="fade-up">
+                    <div class="modern-card-header">
+                        <div class="modern-card-icon">
+                            <img src="images/PAN CARD.jpg.jpeg" alt="PAN Card Services" class="service-image">
+                            
+                        </div>
+                        <h3 class="modern-card-title">PAN Card Services</h3>
+                    </div>
+                    <div class="modern-card-content">
+                        <ul class="modern-service-list">
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">New PAN Card</div>
+                                    <div class="modern-service-desc">Apply for new PAN card</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">PAN Card Correction</div>
+                                    <div class="modern-service-desc">Correct details in PAN card</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                               <div>
+                                   <div class="modern-service-name">Aadhaar - PAN Linking</div>
+                                   <div class="modern-service-desc">Link Aadhaar with PAN</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modern-card-footer">
+                        <a href="tel:+919944558484" class="modern-card-btn phone-btn">
+                            <i class="fas fa-phone"></i> <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20PAN%20Card%20Services" 
+                           class="modern-card-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 9. Ration Card Services -->
+                <div class="modern-service-card" data-aos="fade-up">
+                    <div class="modern-card-header">
+                        <div class="modern-card-icon">
+                            <img src="images/SMART CARD.jpg.jpeg" alt="Ration Card Services" class="service-image">
+                           
+                        </div>
+                        <h3 class="modern-card-title">Ration Card Services</h3>
+                    </div>
+                    <div class="modern-card-content">
+                        <ul class="modern-service-list">
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">New Smart Card Apply</div>
+                                    <div class="modern-service-desc">Apply for new ration card</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Name Add/Delete</div>
+                                    <div class="modern-service-desc">Add or delete family members</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Address Change</div>
+                                    <div class="modern-service-desc">Change address on ration card</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Family Head Change</div>
+                                    <div class="modern-service-desc">Change family head in ration card</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Re-print Card Apply</div>
+                                    <div class="modern-service-desc">Apply for ration card reprint</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modern-card-footer">
+                        <a href="tel:+919944558484" class="modern-card-btn phone-btn">
+                            <i class="fas fa-phone"></i> <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20Ration%20Card%20Services" 
+                           class="modern-card-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 10. Voter ID Services -->
+                <div class="modern-service-card" data-aos="fade-up">
+                    <div class="modern-card-header">
+                        <div class="modern-card-icon">
+                            <img src="images/VOTER ID.png" alt="Voter ID Services" class="service-image">
+                            
+                        </div>
+                        <h3 class="modern-card-title">Voter ID Services</h3>
+                    </div>
+                    <div class="modern-card-content">
+                        <ul class="modern-service-list">
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">New Voter ID Apply</div>
+                                    <div class="modern-service-desc">Apply for new voter ID card</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Voter ID Correction</div>
+                                    <div class="modern-service-desc">Correct details in voter ID</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modern-card-footer">
+                        <a href="tel:+919944558484" class="modern-card-btn phone-btn">
+                            <i class="fas fa-phone"></i> <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20Voter%20ID%20Services" 
+                           class="modern-card-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 11. Udyam Registration -->
+                <div class="modern-service-card" data-aos="fade-up">
+                    <div class="modern-card-header">
+                        <div class="modern-card-icon">
+                            <img src="images/MSME.png" alt="Udyam Registration" class="service-image">
+                           
+                        </div>
+                        <h3 class="modern-card-title">Udyam Registration (MSME)</h3>
+                    </div>
+                    <div class="modern-card-content">
+                        <ul class="modern-service-list">
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">New Udyam Registration</div>
+                                    <div class="modern-service-desc">Register new MSME business</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Udyam Renewal</div>
+                                    <div class="modern-service-desc">Renew MSME registration</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modern-card-footer">
+                        <a href="tel:+919944558484" class="modern-card-btn phone-btn">
+                            <i class="fas fa-phone"></i> <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20Udyam%20Registration%20Services" 
+                           class="modern-card-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 12. Register Office Services -->
+                <div class="modern-service-card" data-aos="fade-up">
+                    <div class="modern-card-header">
+                        <div class="modern-card-icon">
+                            <img src="images/REGISTER OFFICE.jpg.jpeg" alt="Register Office Services" class="service-image">
+                            
+                        </div>
+                        <h3 class="modern-card-title">Register Office Services</h3>
+                    </div>
+                    <div class="modern-card-content">
+                        <ul class="modern-service-list">
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Encumbrance Certificate (EC)</div>
+                                    <div class="modern-service-desc">SRO QR EC and Online EC</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">SRO Certificate Copy</div>
+                                    <div class="modern-service-desc">Document copy from Sub-Registrar Office</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Guideline Value</div>
+                                    <div class="modern-service-desc">Check property guideline value</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modern-card-footer">
+                        <a href="tel:+919944558484" class="modern-card-btn phone-btn">
+                            <i class="fas fa-phone"></i> <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20Register%20Office%20Services" 
+                           class="modern-card-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 13. Patta/Chitta Services -->
+                <div class="modern-service-card" data-aos="fade-up">
+                    <div class="modern-card-header">
+                        <div class="modern-card-icon">
+                            <img src="images/PATTA CHITTA.jpg.jpeg" alt="Patta/Chitta Services" class="service-image">
+                            
+                        </div>
+                        <h3 class="modern-card-title">Patta/Chitta Services</h3>
+                    </div>
+                    <div class="modern-card-content">
+                        <ul class="modern-service-list">
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Patta Apply(Rural and Urban)</div>
+                                    <div class="modern-service-desc">Apply for new patta</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Land Survey Apply</div>
+                                    <div class="modern-service-desc">Apply for land survey</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Patta Print</div>
+                                    <div class="modern-service-desc">Print patta document</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">TSLR Extract</div>
+                                    <div class="modern-service-desc">Town Survey Land Register</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">FMB Print</div>
+                                    <div class="modern-service-desc">Field Measurement Book print</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">A-Register Extract</div>
+                                    <div class="modern-service-desc">Extract from A-Register</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modern-card-footer">
+                        <a href="tel:+919944558484" class="modern-card-btn phone-btn">
+                            <i class="fas fa-phone"></i> <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20Patta%2FChitta%20Services" 
+                           class="modern-card-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 14. Ticket Services -->
+                <div class="modern-service-card" data-aos="fade-up">
+                    <div class="modern-card-header">
+                        <div class="modern-card-icon">
+                            <img src="images/TICKET.jpg.jpeg" alt="Ticket Services" class="service-image">
+                            
+                        </div>
+                        <h3 class="modern-card-title">Ticket Services</h3>
+                    </div>
+                    <div class="modern-card-content">
+                        <ul class="modern-service-list">
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Bus Ticket Booking</div>
+                                    <div class="modern-service-desc">Online bus ticket booking</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Train Ticket Booking</div>
+                                    <div class="modern-service-desc">IRCTC train ticket booking</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Flight Ticket Booking</div>
+                                    <div class="modern-service-desc">Domestic & international flights</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modern-card-footer">
+                        <a href="tel:+919944558484" class="modern-card-btn phone-btn">
+                            <i class="fas fa-phone"></i> <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20Ticket%20Booking%20Services" 
+                           class="modern-card-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 15. Darshan Ticket Services -->
+                <div class="modern-service-card" data-aos="fade-up">
+                    <div class="modern-card-header">
+                        <div class="modern-card-icon">
+                            <img src="images/DARSHAN TICKET.jpg.jpeg" alt="Darshan Ticket Services" class="service-image">
+                           
+                        </div>
+                        <h3 class="modern-card-title">Darshan Ticket Services</h3>
+                    </div>
+                    <div class="modern-card-content">
+                        <ul class="modern-service-list">
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">TTD Ticket Booking</div>
+                                    <div class="modern-service-desc">Tirumala Tirupati darshan tickets</div>
+                                    <div class="modern-sub-service"><i class="fas fa-caret-right"></i> 300 Darshan</div>
+                                    <div class="modern-sub-service"><i class="fas fa-caret-right"></i> Seva Tickets</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Sabarimala Booking</div>
+                                    <div class="modern-service-desc">Sabarimala darshan booking</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Shirdi Ticket Booking</div>
+                                    <div class="modern-service-desc">Shirdi Sai Baba temple tickets</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modern-card-footer">
+                        <a href="tel:+919944558484" class="modern-card-btn phone-btn">
+                            <i class="fas fa-phone"></i> <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20Darshan%20Ticket%20Services" 
+                           class="modern-card-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 16. Payment Services -->
+                <div class="modern-service-card" data-aos="fade-up">
+                    <div class="modern-card-header">
+                        <div class="modern-card-icon">
+                            <img src="images/PAYMENT SERVICE.jpg.jpeg" alt="Payment Services" class="service-image">
+                           
+                        </div>
+                        <h3 class="modern-card-title">Payment Services</h3>
+                    </div>
+                    <div class="modern-card-content">
+                        <ul class="modern-service-list">
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">College Fee Payment</div>
+                                    <div class="modern-service-desc">All college/university fees</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Bill Payment</div>
+                                    <div class="modern-service-desc">All utility bill payments</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Vehicle Fine Payment</div>
+                                    <div class="modern-service-desc">Traffic fine and challan payment</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modern-card-footer">
+                        <a href="tel:+919944558484" class="modern-card-btn phone-btn">
+                            <i class="fas fa-phone"></i> <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20Payment%20Services" 
+                           class="modern-card-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 17. Other Services -->
+                <div class="modern-service-card" data-aos="fade-up">
+                    <div class="modern-card-header">
+                        <div class="modern-card-icon">
+                            <img src="images/OTHER SERVICEW.jpg.jpeg" alt="Other Services" class="service-image">
+                            
+                        </div>
+                        <h3 class="modern-card-title">Other Services</h3>
+                    </div>
+                    <div class="modern-card-content">
+                        <ul class="modern-service-list">
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Spiral Binding</div>
+                                    <div class="modern-service-desc">Professional spiral binding</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Soft Binding</div>
+                                    <div class="modern-service-desc">Soft binding for thesis/documents</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modern-card-footer">
+                        <a href="tel:+919944558484" class="modern-card-btn phone-btn">
+                            <i class="fas fa-phone"></i> <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20Other%20Services%20(Spiral%20Binding%2C%20Soft%20Binding)" 
+                           class="modern-card-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 18. PF Services -->
+                <div class="modern-service-card" data-aos="fade-up">
+                    <div class="modern-card-header">
+                        <div class="modern-card-icon">
+                            <img src="images/PF.jpg.jpeg" alt="PF Services" class="service-image">
+                            
+                        </div>
+                        <h3 class="modern-card-title">PF Services</h3>
+                    </div>
+                    <div class="modern-card-content">
+                        <ul class="modern-service-list">
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">UAN Activation</div>
+                                    <div class="modern-service-desc">Activate Universal Account Number</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">PF Claim</div>
+                                    <div class="modern-service-desc">Provident Fund withdrawal</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Pension Claim</div>
+                                    <div class="modern-service-desc">Employee pension scheme claims</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">E-Nomination</div>
+                                    <div class="modern-service-desc">Online nomination for PF</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">KYC Update</div>
+                                    <div class="modern-service-desc">Update KYC details in PF</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modern-card-footer">
+                        <a href="tel:+919944558484" class="modern-card-btn phone-btn">
+                            <i class="fas fa-phone"></i> <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20PF%20Services" 
+                           class="modern-card-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 19. Exam Application Services -->
+                <div class="modern-service-card" id="exam" data-aos="fade-up">
+                    <div class="modern-card-header">
+                        <div class="modern-card-icon">
+                            <img src="images/EXAM.jpg.jpeg" alt="Exam Applications" class="service-image">
+                           
+                        </div>
+                        <h3 class="modern-card-title">Exam Applications</h3>
+                    </div>
+                    <div class="modern-card-content">
+                        <ul class="modern-service-list">
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">NEET Exam Apply</div>
+                                    <div class="modern-service-desc">NEET UG/PG application</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">JEE Exam Apply</div>
+                                    <div class="modern-service-desc">JEE Main & Advanced application</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">CUET Exam Apply</div>
+                                    <div class="modern-service-desc">Common University Entrance Test</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">Anna University Application</div>
+                                    <div class="modern-service-desc">UG/PG admission application</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">TANCET Apply</div>
+                                    <div class="modern-service-desc">Tamil Nadu Common Entrance Test</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">SASTRA University Application</div>
+                                    <div class="modern-service-desc">SASTRA admission application</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">TET Exam Apply</div>
+                                    <div class="modern-service-desc">Teacher Eligibility Test</div>
+                                </div>
+                            </li>
+                            <li class="modern-service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <div class="modern-service-name">TNPSC Exam Apply</div>
+                                    <div class="modern-service-desc">All TNPSC group exams</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modern-card-footer">
+                        <a href="tel:+919944558484" class="modern-card-btn phone-btn">
+                            <i class="fas fa-phone"></i> <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20Exam%20Application%20Services" 
+                           class="modern-card-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="services-cta" data-aos="fade-up">
+        <div class="container">
+            <h2>Need Any of These Services?</h2>
+            <p>Our experienced team is ready to help you with all 60+ services listed above. Get professional guidance and fast service today!</p>
+            
+            <div class="cta-buttons">
+                <a href="tel: +919944558484" class="cta-button">
+                    <i class="fas fa-phone"></i> Call Now: +91 9944558484
+                </a>
+                <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20your%20services" 
+                   class="cta-button whatsapp" target="_blank">
+                    <i class="fab fa-whatsapp"></i> WhatsApp Us
+                </a>
+                <a href="index.html" class="cta-button">
+                    <i class="fas fa-home"></i> Back to Home
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-bg"></div>
+        <div class="footer-overlay"></div>
+        
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <img src="images/logo2.png" alt="Sri Vaasan Logo" style="max-height:100px; width:auto;">
+                    </div>
+                    <p>Your trusted one-stop solution for all digital and document services in Kumbakonam since 2013. We pride ourselves on delivering fast, reliable, and affordable services to our community.</p>
+                    <div class="social-icons">
+                        <a href="#" style="text-decoration: none;"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/vaasanbrowsing?utm_source=qr&igsh=ZXllZmliaHY2azB4" style="text-decoration: none;"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-services">
+                    <h4>Popular Services</h4>
+                    <ul>
+                        <li><a href="#passport"><i class="fas fa-chevron-right"></i> Passport Services</a></li>
+                        <li><a href="#aadhaar"><i class="fas fa-chevron-right"></i> Aadhaar Services</a></li>
+                        <li><a href="#printing"><i class="fas fa-chevron-right"></i> Printing Services</a></li>
+                        <li><a href="#exam"><i class="fas fa-chevron-right"></i> Exam Applications</a></li>
+                        <li><a href="#tneb"><i class="fas fa-chevron-right"></i> TNEB Services</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Contact Us</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h5>Our Location</h5>
+                                <p>1A, Ramasamy Kovil East Street<br>Kumbakonam, Tamil Nadu - 612001</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h5>Call Us</h5>
+                                <p><a href="tel: +919944558484">+91 9944558484</a></p>
+                            </div>
+                        </div>
+                        
+                         <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h5>Working Hours</h5>
+                                <p>Mon-Sat: 9:30 AM To 2:30 PM -3.30 PM To 9.00 PM <br>Sunday: Holiday</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="open-status">
+                        <i class="fas fa-circle"></i> <span id="current-status">Now Open: 9:30 AM - 9:00 PM</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sri Vaasan Browsing & E-Sevai Maiyam. All rights reserved.</p>
+                <p>Your trusted digital solution center in Kumbakonam |  Serving the community since 2013</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <a href="https://wa.me/919944558484?text=Hello%20Sri%20Vaasan%20Browsing%20Centre%2C%20I%20need%20assistance%20with%20your%20services" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize Loading Bar
+            const loadingBar = document.getElementById('loadingBar');
+            setTimeout(() => {
+                loadingBar.style.width = '100%';
+                setTimeout(() => {
+                    loadingBar.style.opacity = '0';
+                    loadingBar.style.transition = 'opacity 0.5s ease';
+                    setTimeout(() => loadingBar.remove(), 500);
+                }, 300);
+            }, 100);
+
+            // DOM Elements
+            const backToTopBtn = document.getElementById('backToTop');
+            const navbar = document.querySelector('.navbar');
+            const hamburger = document.querySelector('.hamburger');
+            const navMenu = document.querySelector('.nav-menu');
+            const navOverlay = document.querySelector('.nav-overlay');
+            const navLinks = document.querySelectorAll('.nav-link');
+            const modernTabBtns = document.querySelectorAll('.modern-tab-btn');
+            const modernServiceCards = document.querySelectorAll('.modern-service-card');
+
+            // Back to top button
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 300) {
+                    backToTopBtn.classList.add('show');
+                } else {
+                    backToTopBtn.classList.remove('show');
+                }
+                
+                // Navbar scroll effect
+                if (window.scrollY > 100) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            });
+
+            backToTopBtn.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+
+            // Mobile Menu Toggle
+            hamburger.addEventListener('click', function() {
+                this.classList.toggle('active');
+                navMenu.classList.toggle('mobile-active');
+                navOverlay.classList.toggle('active');
+                document.body.style.overflow = navMenu.classList.contains('mobile-active') ? 'hidden' : 'auto';
+            });
+
+            navOverlay.addEventListener('click', function() {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('mobile-active');
+                navOverlay.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            });
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('mobile-active');
+                    navOverlay.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                    
+                    navLinks.forEach(item => item.classList.remove('active'));
+                    link.classList.add('active');
+                });
+            });
+
+            // Modern Tab Navigation
+            modernTabBtns.forEach(btn => {
+                btn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    
+                    modernTabBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    const targetElement = document.getElementById(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 120,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+                // Update open status - FIXED TIMING
+            function updateOpenStatus() {
+                const now = new Date();
+                const hours = now.getHours();
+                const minutes = now.getMinutes();
+                const day = now.getDay(); // 0 = Sunday, 1 = Monday, etc.
+                const statusElement = document.getElementById('current-status');
+                
+                let isOpen = false;
+                
+                // Check if it's Monday to Saturday (1-6)
+                if (day >= 1 && day <= 6) {
+                    // First session: 9:30 AM to 2:30 PM
+                    if ((hours > 9 || (hours === 9 && minutes >= 30)) && 
+                        (hours < 14 || (hours === 14 && minutes <= 30))) {
+                        isOpen = true;
+                    }
+                    // Second session: 3:30 PM to 9:00 PM
+                    else if ((hours > 15 || (hours === 15 && minutes >= 30)) && 
+                            (hours < 21 || (hours === 21 && minutes === 0))) {
+                        isOpen = true;
+                    }
+                }
+                
+                if (isOpen) {
+                    if ((hours > 9 || (hours === 9 && minutes >= 30)) && 
+                        (hours < 14 || (hours === 14 && minutes <= 30))) {
+                        statusElement.innerHTML = `Now Open: 9:30 AM - 2:30 PM (Morning Session)`;
+                    } else {
+                        statusElement.innerHTML = `Now Open: 3:30 PM - 9:00 PM (Evening Session)`;
+                    }
+                    statusElement.style.color = '#4cd964';
+                } else {
+                    // Show appropriate message
+                    if (day === 0) { // Sunday
+                        statusElement.innerHTML = 'Closed - Opens Monday 9:30 AM';
+                    } else if (hours < 9 || (hours === 9 && minutes < 30)) {
+                        statusElement.innerHTML = 'Closed - Opens at 9:30 AM';
+                    } else if ((hours >= 14 && minutes > 30) && (hours < 15 || (hours === 15 && minutes < 30))) {
+                        statusElement.innerHTML = 'Closed - Reopens at 3:30 PM';
+                    } else if (hours >= 21 || (hours === 21 && minutes > 0)) {
+                        if (day === 6) { // Saturday
+                            statusElement.innerHTML = 'Closed - Opens Monday 9:30 AM';
+                        } else {
+                            statusElement.innerHTML = 'Closed - Opens Tomorrow 9:30 AM';
+                        }
+                    } else {
+                         statusElement.innerHTML = 'Lunch Break (2:30 PM - 3:30 PM)';
+                    }
+                    statusElement.style.color = '#ff6b6b';
+                }
+            }
+
+            updateOpenStatus();
+            setInterval(updateOpenStatus, 60000); // Update every minute
+
+
+            // Add hover effects to modern service cards
+            modernServiceCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-10px) scale(1.02)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                });
+            });
+
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 100,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // WhatsApp button functionality
+            const whatsappButtons = document.querySelectorAll('.whatsapp-btn');
+            whatsappButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    // The message is already set in the href attribute
+                });
+            });
+
+            // Image loading handling
+            const serviceImages = document.querySelectorAll('.service-image');
+            serviceImages.forEach(img => {
+                img.addEventListener('error', function() {
+                    this.classList.add('error');
+                    this.nextElementSibling.style.display = 'flex';
+                });
+                
+                img.addEventListener('load', function() {
+                    this.classList.remove('loading');
+                });
+            });
+        });
+    </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            offset: 100,
+            once: true
+        });
+    </script>
+</body>
+</html>
